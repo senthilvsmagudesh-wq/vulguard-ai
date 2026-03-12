@@ -1,0 +1,5 @@
+{
+  "name": "VulGuard",
+  "description": "A comprehensive vulnerability scanner with automated modules for SQLi, XSS, headers, and more.",
+  "requestFramePermissions": []
+}
